@@ -57,6 +57,7 @@ UPDATE Alunos SET nome  = 'Ana Sara Santos do Nascimento'  WHERE id = '300041117
 UPDATE Alunos SET nome = 'Fernanda Matos nascimento'  WHERE id = '700040717'
 UPDATE Alunos SET endereco = 'Rua das Flores, Centro, Rio Branco - AC'  WHERE id = '2300041150'
 UPDATE Alunos SET endereco = 'Rua das Flores, Centro, Rio Branco - AC'  WHERE id = '2200041148'
+UPDATE Alunos SET endereco = 'Rua das Flores, Centro, Rio Branco - AC'  WHERE id = '1300039359'
 SELECT * FROM Alunos
 
 
