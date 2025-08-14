@@ -48,8 +48,15 @@ UPDATE Alunos SET id  = '1700041133'  WHERE id = '12700041133'
 UPDATE Alunos SET id  = '2000041125'  WHERE id = '222000041125'
 UPDATE Alunos SET id  = '2100041137'  WHERE id = '255100041137'
 UPDATE Alunos SET id  = '2300041150'  WHERE id = '2300041156660'
-
-
+DELETE FROM Alunos WHERE id = '22656467'
+DELETE FROM Alunos WHERE id = '345689'
+UPDATE Alunos SET situacao  = 'Matriculado'  WHERE id = '2300041150'
+UPDATE Alunos SET situacao  = 'Matriculado'  WHERE id = '2200041148'
+UPDATE Alunos SET nome  = 'Vitoria Akylla Carléo Soares Lima'  WHERE id = '2300041150'
+UPDATE Alunos SET nome  = 'Ana Sara Santos do Nascimento'  WHERE id = '300041117'
+UPDATE Alunos SET nome = 'Fernanda Matos nascimento'  WHERE id = '700040717'
+UPDATE Alunos SET endereco = 'Rua das Flores, Centro, Rio Branco - AC'  WHERE id = '2300041150'
+UPDATE Alunos SET endereco = 'Rua das Flores, Centro, Rio Branco - AC'  WHERE id = '2200041148'
 SELECT * FROM Alunos
 
 
